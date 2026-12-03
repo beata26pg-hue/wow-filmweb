@@ -15,11 +15,14 @@ export function displayWow(wow) {
     quote.textContent = wow.full_line;
 
     //video
+    const videoWrapper = document.createElement("div");
+    videoWrapper.classList.add("video-wrapper");
     const video = document.createElement("video");
     video.src = wow.video["720p"];
     video.controls = true;
     video.poster = wow.poster;
 
+    videoWrapper.append(video);
     containerDiv.append(
         title,
         year,
@@ -29,7 +32,7 @@ export function displayWow(wow) {
 
 
     wowCard.replaceChildren(
-        video,
+        videoWrapper,
         containerDiv
     );
 
