@@ -36,10 +36,4 @@ export function displayWow(wow) {
         containerDiv
     );
 
-    console.log(wow.movie);
-    console.log(wow.year);
-    console.log(wow.director);
-    console.log(wow.full_line);
-    console.log(wow.video["720p"]);
-
 }

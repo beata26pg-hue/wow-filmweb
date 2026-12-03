@@ -7,6 +7,8 @@ export function initMovieSwiper() {
         slidesPerView: 2,
         loop: true,
         pagination: true,
+        slidesPerView: 5,
+        slidesPerGroup: 5,
         navigation: {
             nextEl: '.swiper-button-next',
             prevEl: '.swiper-button-prev',
