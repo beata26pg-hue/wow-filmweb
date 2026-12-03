@@ -314,3 +314,19 @@ video {
   border-radius: 10px;
   border: 1px solid
 }
+
+
+.mySwiper {
+  width: 100%;
+  height: 600px;
+
+  .swiper-slide img {
+    height: 280px;
+    width: 100%;
+    object-fit: contain;
+  }
+}
+
+.mySwiper .swiper-slide {
+  height: calc((100% - 30px) / 2);
+}

@@ -1,20 +1,19 @@
 import Swiper from "swiper/bundle";
 import "swiper/css/bundle";
 
+
 export function initMovieSwiper() {
-    return new Swiper(".movie-swiper", {
-        slidesPerView: 3,
-        spaceBetween: 20,
-
-        navigation: {
-            nextEl: ".swiper-button-next",
-            prevEl: ".swiper-button-prev",
+    return new Swiper(".mySwiper", {
+        slidesPerView: 4,
+        grid: {
+            rows: 2,
         },
-
+        spaceBetween: 20,
         pagination: {
-            el: ".swiper-pagination",
+            el: '.swiper-pagination',
             clickable: true,
         },
+
 
         breakpoints: {
             320: {
@@ -24,8 +23,9 @@ export function initMovieSwiper() {
                 slidesPerView: 2,
             },
             1024: {
-                slidesPerView: 3,
+                slidesPerView: 4,
             },
         },
     });
 }
+
