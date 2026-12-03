@@ -61,4 +61,3 @@ btnGenerateWow.addEventListener("click", handleRandomWow);
 
 handleRandomWow();
 loadMovies();
-initMovieSwiper();
