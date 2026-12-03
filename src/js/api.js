@@ -14,7 +14,7 @@ async function fetchData(url) {
 // Get random Wow
 export async function getRandomWow() {
     const data = await fetchData(`${API_URL}/random`);
-    console.log("Random API data:", data);
+    //("Random API data:", data);
     return data[0];
 }
 

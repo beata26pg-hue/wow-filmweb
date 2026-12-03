@@ -203,6 +203,9 @@ code,
   object-fit: contain;
 }
 
+.swiper {
+  padding-top: 8px !important;
+}
 
 .mySwiper {
   width: 100%;
@@ -211,6 +214,8 @@ code,
   @media (min-width: 1024px) {
     height: 620px;
   }
+
+
 
   .swiper-slide img {
     height: 280px;
