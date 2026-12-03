@@ -6,6 +6,11 @@ export function initMovieSwiper() {
     return new Swiper(".mySwiper", {
         slidesPerView: 2,
         loop: true,
+        pagination: true,
+        navigation: {
+            nextEl: '.swiper-button-next',
+            prevEl: '.swiper-button-prev',
+        },
         grid: {
             rows: 2,
         },
