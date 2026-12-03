@@ -301,3 +301,16 @@ code {
     border-right-color: var(--border);
   }
 }
+
+
+#wow-card {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+}
+
+video {
+  width: 100%;
+  max-width: 700px;
+  border-radius: 10px;
+  border: 1px solid
+}

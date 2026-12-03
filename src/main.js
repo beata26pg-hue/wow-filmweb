@@ -13,6 +13,7 @@ async function getRandomWow() {
     const wow = data[0];
 
     //HTML
+    const containerDiv = document.createElement("div")
     const title = document.createElement("h2");
     title.textContent = wow.movie;
 
@@ -25,11 +26,23 @@ async function getRandomWow() {
     const quote = document.createElement("p");
     quote.textContent = wow.full_line;
 
-    wowCard.replaceChildren(
+    //video
+    const video = document.createElement("video");
+    video.src = wow.video["720p"];
+    video.controls = true;
+    video.poster = wow.poster;
+
+    containerDiv.append(
       title,
       year,
       director,
-      quote
+      quote,
+    );
+
+
+    wowCard.replaceChildren(
+      video,
+      containerDiv
     );
 
     console.log(wow.movie);
