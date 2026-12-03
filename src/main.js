@@ -38,17 +38,27 @@ async function loadMovies() {
             .filter(result => result.status === "fulfilled")
             .map(result => result.value);
 
-        displayMovies(movieData);
+        displayMovies(movieData, getMovieWow);
+
         initMovieSwiper();
 
     } catch (error) {
         console.error("Get movies error:", error);
     }
 }
+async function getMovieWow(movie) {
+    try {
+        const wow = await getMovieData(movie);
+        displayWow(wow);
+
+    } catch (error) {
+        console.error("Movie wow error:", error);
+    }
+}
 
 // Events
 btnGenerateWow.addEventListener("click", handleRandomWow);
 
-
 handleRandomWow();
 loadMovies();
+initMovieSwiper();

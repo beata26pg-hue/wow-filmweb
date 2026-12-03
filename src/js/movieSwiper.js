@@ -4,7 +4,8 @@ import "swiper/css/bundle";
 
 export function initMovieSwiper() {
     return new Swiper(".mySwiper", {
-        slidesPerView: 4,
+        slidesPerView: 2,
+        loop: true,
         grid: {
             rows: 2,
         },
@@ -16,14 +17,12 @@ export function initMovieSwiper() {
 
 
         breakpoints: {
-            320: {
-                slidesPerView: 1,
-            },
+
             640: {
-                slidesPerView: 2,
+                slidesPerView: 4,
             },
             1024: {
-                slidesPerView: 4,
+                slidesPerView: 5,
             },
         },
     });

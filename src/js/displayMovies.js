@@ -1,4 +1,4 @@
-export function displayMovies(movies) {
+export function displayMovies(movies, onMovieClick) {
     const container = document.querySelector(".swiper-wrapper");
 
     container.innerHTML = "";
@@ -11,8 +11,11 @@ export function displayMovies(movies) {
         image.src = movie.poster;
         image.alt = movie.movie;
 
-        slide.append(image);
+        image.addEventListener("click", () => {
+            onMovieClick(movie.movie);
+        });
 
+        slide.append(image);
         container.append(slide);
     });
 }
