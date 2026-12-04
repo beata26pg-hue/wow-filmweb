@@ -24,13 +24,11 @@ export function initMovieSwiper() {
         breakpoints: {
             640: {
                 slidesPerView: 4,
-                slidesPerView: 4,
                 slidesPerGroup: 4,
             },
             1024: {
                 slidesPerView: 5,
-                slidesPerView: 5,
-                slidesPerGroup: 2,
+                slidesPerGroup: 5,
                 grid: {
                     rows: 2,
                 },
