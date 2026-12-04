@@ -7,14 +7,12 @@ async function fetchData(url) {
     if (!response.ok) {
         throw new Error(`HTTP error: ${response.status}`);
     }
-
     return response.json();
 }
 
 // Get random Wow
 export async function getRandomWow() {
     const data = await fetchData(`${API_URL}/random`);
-    //("Random API data:", data);
     return data[0];
 }
 
